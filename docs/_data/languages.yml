@@ -1,0 +1,12 @@
+- code: zh
+  name: 中文
+  dir: ltr
+  switcher: 选择语言
+  feed: feed-zh.xml
+  home:
+    intro: "每天 08:00（北京时间）自动聚合 GitHub、Hacker News、RSS、Telegram 与 Google News，由 AI 筛选打分并生成中文简报。"
+    docs: 往期归档
+    digest: 每日速递
+    subscribe: 订阅 RSS
+    empty: 暂无内容
+    links: []

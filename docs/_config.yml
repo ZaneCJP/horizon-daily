@@ -1,0 +1,25 @@
+theme: jekyll-theme-cayman
+title: 🌅 Zane 的每日简报 · Horizon Daily
+description: 个人 AI 驱动的新闻雷达 — 每日 AI / 开源 / 安全 / 科技精选
+baseurl: "/horizon-daily"
+url: "https://zanecjp.github.io"
+lang: "zh-CN"
+
+markdown: kramdown
+future: true
+plugins:
+  - jekyll-feed
+feed:
+  path: feed.xml
+
+exclude:
+  - ".github"
+  - "README.md"
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "default"
+      lang: "zh"
